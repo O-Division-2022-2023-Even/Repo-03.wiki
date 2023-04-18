@@ -24,4 +24,14 @@
 ||| Expansion Board A4988 Driver|
 ||| A4988 Stepper motor driver |
 ||| Mg90S Metal Gear Servo|
+|5|Rack and pinioin machine|wires|The relay as a switch, when the card comes to the stamping arm, relay stop the dc motor and actuate the rack and pinion mechanism, as it moves in linear direction the card get stamp.|https://learnmech.com/design-and-fabrication-of-automatic-stamping-machine-for-post-card/|
+||conveyor belt|
+||dc motor|
+||shaft|
+|6|stepper motor|wires|when current is passed,the plastic passed will get sealed |https://youtu.be/kfkwATSa50g|
+||pulley|switch|
+||pulley bearing steals|
+||soldering iron KS-80 R|
+
+
 
