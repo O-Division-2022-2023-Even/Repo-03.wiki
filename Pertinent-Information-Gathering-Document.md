@@ -16,7 +16,11 @@
 |||Heat sink|
 |||Battery|
 |||Multimeter|
-|4| Stepper motor | Arduino uno R3 |
+|3|Stepper motor|switch|Stamping|https://youtu.be/cdQK07iDmPk|
+||hand fan|LED board|
+||......||
+||.......|
+|4| Stepper motor | Arduino uno R3 |Writing|https://youtu.be/S8YVlR_1hlo|
 ||| Expansion Board A4988 Driver|
 ||| A4988 Stepper motor driver |
 ||| Mg90S Metal Gear Servo|
