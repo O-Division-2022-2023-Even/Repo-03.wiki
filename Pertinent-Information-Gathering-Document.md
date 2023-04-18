@@ -3,7 +3,7 @@
 
 |      | Mechanical  | Electronics|                                         |     |
 |------|------------ |------------|-----------------------------------------|-----|
-|1|stepper motor|switch|stamping |https://youtu.be/imURIY-eqqA|
+|1|stepper motor|switch|Stamping is performed when the stamping logo pressed on ink pad automatically and then on pressing on the paper ,the log get stamped on paper. |https://youtu.be/imURIY-eqqA|
 | |pulley|wires| | |
 |2| Stepper Motor | LM7812CV | stamping|https://youtu.be/ZdLs4QHct60|
 || Pulley | LM7805CV |
@@ -16,7 +16,7 @@
 |||Heat sink|
 |||Battery|
 |||Multimeter|
-|3|Stepper motor|switch|Stamping|https://youtu.be/cdQK07iDmPk|
+|3|Stepper motor|switch|Stamping is performed when ink is poured at ink holder and then spread on sheet and when switch is on, logo is stamped on the paper|https://youtu.be/cdQK07iDmPk|
 ||hand fan|LED board|
 ||......||
 ||.......|
@@ -28,7 +28,7 @@
 ||conveyor belt|
 ||dc motor|
 ||shaft|
-|6|stepper motor|wires|when current is passed,the plastic passed will get sealed |https://youtu.be/kfkwATSa50g|
+|6|stepper motor|wires|sealing of plastic is performed,when current is passed through machine plastic passed through it and then plastic get sealed |https://youtu.be/kfkwATSa50g|
 ||pulley|switch|
 ||pulley bearing steals|
 ||soldering iron KS-80 R|
