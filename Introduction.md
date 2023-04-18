@@ -12,20 +12,20 @@ Phone no :9148996646
 
 Name     :K Harshvardan R Patil
 
-USN      :01FE22BEC2
+USN      :01FE22BEC248
 
 Roll no  :1550
 
-Phone no :
+Phone no :9483228922
 
 
 Name     :Shreya Narayanappa Bennur
 
-USN      :01FE22BEE
+USN      :01FE22BEE033
 
 Roll no  :1552
 
-Phone no :
+Phone no :7019175290
 
 
 Name     :Gagandeep Shinde
@@ -34,5 +34,5 @@ USN      :01FE22BEE
 
 Roll no  :1560
 
-Phone no :
+Phone no :8073324756
 
