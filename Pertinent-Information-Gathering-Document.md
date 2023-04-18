@@ -17,4 +17,8 @@
 |||Battery|
 |||Multimeter|
 
+|4| Stepper motor | Arduino uno R3 |
+||| Expansion Board A4988 Driver|
+||| A4988 Stepper motor driver |
+||| Mg90S Metal Gear Servo|
 
