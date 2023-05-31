@@ -33,7 +33,7 @@
 |15|Crimp connector||1x8|4|
 |16|Crimp connector||1x4|2|
 |17|Conveyor belt|Rubber||1|
-|18|Rod|Steel||397length,10mmdia|2|
+|18|Rod|Steel|397length,10mmdia|2|
 |19|Blade|Steel|60x10x2mm|1|
 |20|Rod holder|plastic|10x10x10mm|2|
 |21|Blade holder|Plastic|50x40x10mm|1|
