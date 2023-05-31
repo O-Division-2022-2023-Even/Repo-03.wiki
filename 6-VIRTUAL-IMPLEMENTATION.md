@@ -40,5 +40,6 @@
 |22|cylinderical mover|Steel|398mmlength,10mm dia|1|
 |23|Gear|Platsic|20mm|1|
 |24|Gear|Plastic|10mm|1|
-
+|25|Screw|steel||13|
+|26|Bolt|steel||13|
 
