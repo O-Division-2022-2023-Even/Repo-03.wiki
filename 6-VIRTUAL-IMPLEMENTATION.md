@@ -43,8 +43,7 @@
 |20|Rod holder|plastic|10x10x10mm|2|
 |21|Blade holder|Plastic|50x40x10mm|1|
 |22|cylinderical mover|Steel|398mmlength,10mm dia|1|
-|23|Gear|Platsic|20mm|1|
-|24|Gear|Plastic|10mm|1|
-|25|Screw|steel||13|
-|26|Bolt|steel||13|
-
+|23|Gear|Platsic||2|
+|24|Screw|steel||13|
+|25|Bolt|steel||13|
+|26|Clamps|Plastic||2|
