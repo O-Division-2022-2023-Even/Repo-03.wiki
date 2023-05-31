@@ -13,7 +13,8 @@
 # 6.2 3D Modelling
 
 # 6.3 Circuit diagram
-![WhatsApp Image 2023-05-14 at 22 59 26](https://github.com/O-Division-2022-2023-Even/Repo-03/assets/130580948/8788e31e-91bc-44ac-99aa-52e94fb5dd80)
+![WhatsApp Image 2023-05-31 at 14 46 39](https://github.com/O-Division-2022-2023-Even/Repo-03/assets/130580948/bef69cb5-ce34-4a0c-9af6-f782f95a5ce7)
+
 
 # 6.4 Flow chart
 ![Screenshot 2023-05-31 131116](https://github.com/O-Division-2022-2023-Even/Repo-03/assets/130580948/330d5996-34d9-4e49-8e0f-4580ec5ca2a1)
