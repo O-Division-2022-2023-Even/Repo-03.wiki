@@ -8,8 +8,37 @@
 
 
 # 6.2 3D Modelling
+
 # 6.3 Circuit diagram
 ![WhatsApp Image 2023-05-14 at 22 59 26](https://github.com/O-Division-2022-2023-Even/Repo-03/assets/130580948/8788e31e-91bc-44ac-99aa-52e94fb5dd80)
 
 # 6.4 Flow chart
 # 6.5 Bill of Materials
+|Sl.no|Part name|Name of the consumabale|Specification|Qty|
+|-----|---------|-----------------------|-------------|---|
+|1|Base|Acrylic sheet|400x300x5mm|1|
+|2|Base|Foam sheet|395x294x5mm|1|
+|3|PCB holder|Foam sheet|120x80x5mm|1|
+|4|Aluminium channel|Steel|395x10x2mm|2|
+|5|Aluminium channel|Steel|401x20x2mm|1|
+|6|Nema 17 stepper motor|||1|
+|7|A4988 Stepper motor|||1|
+|8|PCB|||1|
+|9|Aurdino mega|||1|
+|10|PCB terminal|||5|
+|11|Oled display|||1|
+|12|Sevo extension cabel|||1|
+|13|Button|||6|
+|14|Stepstic stepper motor|||2|
+|15|Crimp connector||1x8|4|
+|16|Crimp connector||1x4|2|
+|17|Conveyor belt|Rubber||1|
+|18|Rod|Steel||397length,10mmdia|2|
+|19|Blade|Steel|60x10x2mm|1|
+|20|Rod holder|plastic|10x10x10mm|2|
+|21|Blade holder|Plastic|50x40x10mm|1|
+|22|cylinderical mover|Steel|398mmlength,10mm dia|1|
+|23|Gear|Platsic|20mm|1|
+|24|Gear|Plastic|10mm|1|
+
+
