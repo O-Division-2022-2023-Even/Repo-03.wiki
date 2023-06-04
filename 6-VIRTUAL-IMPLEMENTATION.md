@@ -18,7 +18,8 @@
 
 
 # 6.4 Flow chart
-![Screenshot 2023-05-31 131116](https://github.com/O-Division-2022-2023-Even/Repo-03/assets/130580948/330d5996-34d9-4e49-8e0f-4580ec5ca2a1)
+![image](https://github.com/O-Division-2022-2023-Even/Repo-03/assets/130580948/b71d1969-dacc-4e2d-a27b-67dd90be2fe8)
+
 
 # 6.5 Bill of Materials
 |Sl.no|Part name|Name of the consumabale|Specification|Qty|
