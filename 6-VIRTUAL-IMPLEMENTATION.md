@@ -13,6 +13,12 @@
 
 
 # 6.2 3D Modelling
+![Screenshot 2023-06-08 155443](https://github.com/O-Division-2022-2023-Even/Repo-03/assets/130580948/da9002bb-60c6-49d3-b7a2-5052fe474bce)
+![Screenshot 2023-06-08 155521](https://github.com/O-Division-2022-2023-Even/Repo-03/assets/130580948/925e9337-cebf-47f0-b4e8-950fb8b04cf4)
+![Screenshot 2023-06-08 155558](https://github.com/O-Division-2022-2023-Even/Repo-03/assets/130580948/e5c50f11-7ea6-4e74-b158-9a9020eea5cb)
+![Screenshot 2023-06-08 155705](https://github.com/O-Division-2022-2023-Even/Repo-03/assets/130580948/b069b2c6-b44a-4103-a255-87a8933f254d)
+
+
 
 
 # 6.3 Circuit diagram
