@@ -22,7 +22,8 @@
 
 
 # 6.3 Circuit diagram
-![WhatsApp Image 2023-05-31 at 14 46 39](https://github.com/O-Division-2022-2023-Even/Repo-03/assets/130580948/bef69cb5-ce34-4a0c-9af6-f782f95a5ce7)
+![Screenshot 2023-07-14 143716](https://github.com/O-Division-2022-2023-Even/Repo-03/assets/130580948/2cafa378-b2a2-433b-8c98-4fd14d090750)
+
 
 
 # 6.4 Flow chart
