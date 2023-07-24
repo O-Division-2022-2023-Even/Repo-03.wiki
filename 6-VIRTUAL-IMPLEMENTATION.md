@@ -59,3 +59,16 @@
 |24|Screw|steel||13|
 |25|Bolt|steel||13|
 |26|Clamps|Plastic||2|
+#6.6.1 MOTOR SIZING
+STEPPER MOTOR
+Volume = pi*(2*2)*360=4521.6cm^3
+density =2.7 g/cm^3
+mass=90 gms
+#6.6.2 Battery sizing
+|Sl.No|Components|Quantity|Voltage specification|
+|-----|----------|---------------------|
+|1|Stepper Motors|2|12V|
+
+F.O.S 
+|Adapter Voltage|Total current requirement|Current rating|
+|12v|600 mA|720 mA|1.2A|
