@@ -33,31 +33,58 @@
 # 6.5 Bill of Materials
 |Sl.no|Part name|Name of the consumabale|Specification|Qty|
 |-----|---------|-----------------------|-------------|---|
-|1|Base|Acrylic sheet|400x300x5mm|1|
-|2|Aluminium channel|Steel|395x10x2mm|2|
-|3|Aluminium channel|Steel|401x20x2mm|1|
-|4|Nema 17 stepper motor|||1|
-|5|A4988 Stepper motor driver|||1|
-|6|Aurdino mega|||1|
-|7|Sevo extension cabel|||1|
-|8|Conveyor belt|Rubber||1|
-|9|Blade|Steel|60x10x2mm|1|
-|10|Roller holder|plastic|10x10x10mm|2|
-|11|Blade holder|Acrylic sheet|50x40x10mm|1|
-|12|Gear|Platsic||2|
-|13|Screw|steel||13|
-|14|Bolt|steel||13|
-|15|Clamps|Plastic||2|
+|1|Base|Foam|381x451.2x12mm|1|
+|2|Paper feeder|Acrylic sheet|400x300x5mm|1|
+|3|Aluminium channel|Steel|395x10x2mm|2|
+|4|Aluminium channel|Steel|401x20x2mm|1|
+|5|Nema 17 stepper motor|||2|
+|6|A4988 Stepper motor driver|||2|
+|7|Aurdino mega|||1|
+|8|Sevo extension cabel|||2|
+|9|Conveyor belt|Rubber||1|
+|10|Blade|Steel|60x10x2mm|1|
+|11|Roller holder|plastic|10x10x10mm|2|
+|12|Blade holder|Acrylic sheet|50x40x10mm|1|
+|13|Gear|Platsic||2|
+|14|Screw|steel||13|
+|15|Bolt|steel||13|
+
+
 #6.6.1 MOTOR SIZING
-STEPPER MOTOR
-Volume = pi*(2*2)*360=4521.6cm^3
+
+STEPPER MOTOR 1
+
+Volume=43.2 cm^3
+
+density=1.85 g/cm^3
+
+mass=51.192 gm
+
+T=0.611
+
+T(FOS)=0.917
+
+
+STEPPER MOTOR 2
+
+Volume = pi*(0.5*0.5)*360=282.6cm^3
+
 density =2.7 g/cm^3
-mass=90 gms
+
+mass=76.3gm
+
+T=0.190
+
+T(FOS)=0.286
+
+
+|Sl.NO|Motor torque|Rpm|Motor type|T(FOS)|
+|-----|------------|---|----------|------|
+|1|0.2 to 1|500 to 5900|Nema 17|0.91|
+|2|0.2 to 1|500 to 5900|Nema 17|0.28|
+
 #6.6.2 Battery sizing
 |Sl.No|Components|Quantity|Voltage specification|
-|-----|----------|---------------------|
+|-----|----------|--------|---------------------|
 |1|Stepper Motors|2|12V|
 
-F.O.S 
-|Adapter Voltage|Total current requirement|Current rating|
-|12v|600 mA|720 mA|1.2A|
