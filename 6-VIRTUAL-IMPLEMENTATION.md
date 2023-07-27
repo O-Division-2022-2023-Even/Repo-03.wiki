@@ -27,7 +27,8 @@
 
 
 # 6.4 Flow chart
-![image](https://github.com/O-Division-2022-2023-Even/Repo-03/assets/130580948/b71d1969-dacc-4e2d-a27b-67dd90be2fe8)
+![flowchart](https://github.com/O-Division-2022-2023-Even/Repo-03/assets/130580948/9a8a8848-1fe7-4672-b460-f282eededf0d)
+
 
 
 # 6.5 Bill of Materials
