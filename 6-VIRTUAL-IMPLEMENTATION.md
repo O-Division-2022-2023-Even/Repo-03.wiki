@@ -34,31 +34,20 @@
 |Sl.no|Part name|Name of the consumabale|Specification|Qty|
 |-----|---------|-----------------------|-------------|---|
 |1|Base|Acrylic sheet|400x300x5mm|1|
-|2|Base|Foam sheet|395x294x5mm|1|
-|3|PCB holder|Foam sheet|120x80x5mm|1|
-|4|Aluminium channel|Steel|395x10x2mm|2|
-|5|Aluminium channel|Steel|401x20x2mm|1|
-|6|Nema 17 stepper motor|||1|
-|7|A4988 Stepper motor|||1|
-|8|PCB|||1|
-|9|Aurdino mega|||1|
-|10|PCB terminal|||5|
-|11|Oled display|||1|
-|12|Sevo extension cabel|||1|
-|13|Button|||6|
-|14|Stepstic stepper motor|||2|
-|15|Crimp connector||1x8|4|
-|16|Crimp connector||1x4|2|
-|17|Conveyor belt|Rubber||1|
-|18|Rod|Steel|397length,10mmdia|2|
-|19|Blade|Steel|60x10x2mm|1|
-|20|Rod holder|plastic|10x10x10mm|2|
-|21|Blade holder|Plastic|50x40x10mm|1|
-|22|cylinderical mover|Steel|398mmlength,10mm dia|1|
-|23|Gear|Platsic||2|
-|24|Screw|steel||13|
-|25|Bolt|steel||13|
-|26|Clamps|Plastic||2|
+|2|Aluminium channel|Steel|395x10x2mm|2|
+|3|Aluminium channel|Steel|401x20x2mm|1|
+|4|Nema 17 stepper motor|||1|
+|5|A4988 Stepper motor driver|||1|
+|6|Aurdino mega|||1|
+|7|Sevo extension cabel|||1|
+|8|Conveyor belt|Rubber||1|
+|9|Blade|Steel|60x10x2mm|1|
+|10|Roller holder|plastic|10x10x10mm|2|
+|11|Blade holder|Acrylic sheet|50x40x10mm|1|
+|12|Gear|Platsic||2|
+|13|Screw|steel||13|
+|14|Bolt|steel||13|
+|15|Clamps|Plastic||2|
 #6.6.1 MOTOR SIZING
 STEPPER MOTOR
 Volume = pi*(2*2)*360=4521.6cm^3
